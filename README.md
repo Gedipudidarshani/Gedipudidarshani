@@ -2,39 +2,18 @@
   <h1>Hi, I'm Gedipudi Darshani 👋</h1>
   <p><b>AI & Data Science Engineer • Deep Learning Researcher • Distributed Systems Builder</b></p>
 
-  <a href="[https://www.linkedin.com/in/gedipudi-darshani](https://www.linkedin.com/in/gedipudi-darshani-1024b9285/)">
+  <a href="https://www.linkedin.com/in/gedipudi-darshani-1024b9285/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:gedipudidarshani@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-  <a href="[https://leetcode.com/u/Gedipudidarshani/](https://leetcode.com/u/darshanigedipudi/)">
+  <a href="https://leetcode.com/u/darshanigedipudi/" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
 </div>
-
 ---
 
-```javascript
-// ═══════════════════════════════════════════════════════════════════
-//  $ python3 profile.py --inspect
-// ═══════════════════════════════════════════════════════════════════
-const engineer = {
-    name:       "Gedipudi Darshani",
-    degree:     "B.Tech AI & Data Science · Saveetha Engineering College · 2023–2027",
-    academics:  "CGPA: 9.17 / 10 · Department Rank 4",
-    location:   "Chennai / Tirupati, India 🇮🇳",
-    
-    highlights: {
-        "datathon_2025": "🏆 IBM Z Datathon 2025 — 2nd Place (Team BIG IRON, Chennai)",
-        "ibm_isdl":      "🎖️ Presented Cardiac MRI AI at IBM Systems Development Lab (ISDL), Bengaluru",
-        "research":      "🛰️ Physics-Guided Latent Diffusion & Swin-Attention for SAR Colorization",
-        "edge_ai":       "🌱 KisanNetra — Offline Edge-AI Sentinel (SIH 2026)"
-    },
-    
-    mission: "Engineering models and systems that don't just score well in notebooks—they survive production constraints."
-};
-```
 
 ---
 
