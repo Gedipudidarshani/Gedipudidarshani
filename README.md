@@ -23,7 +23,7 @@
 
 ### ⚡ At a Glance
 
-> 🌐 **[Live Engineering Portfolio & Resume](https://gedipudidarshani.vercel.app/)** • 🏆 **2× IBM Z Datathon Winner ('25 & '26)** • 🎓 **9.17 CGPA (Dept. Rank 4)** • 🚗 **Incoming Intern @ Stellantis** • 🛰️ **Physics-Guided GenAI** • ⚡ **Kafka & Outbox Systems**
+> 🌐 **[Live Engineering Portfolio & Resume](https://gedipudidarshani.vercel.app/)** • 🏆 **IBM Z Datathon: 2nd (2025) · 3rd APAC (2026)** • 🎓 **9.17 CGPA (Dept. Rank 4)** • 🚗 **Incoming Intern @ Stellantis** • 🛰️ **Physics-Guided GenAI** • ⚡ **Kafka & Outbox Systems**
 
 ---
 
@@ -31,7 +31,7 @@
 
 I started with a simple question: *why do promising ML models break when moved from clean datasets to messy real-world environments?* That curiosity pulled me from foundational Python and Java problem-solving into **physics-guided generative models, clinical vision-language systems, and fault-tolerant data pipelines**.
 
-With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-Person Track) for building an explainable cardiac MRI diagnostic platform—earning an invitation to present our architecture at the **IBM Systems Development Lab (ISDL)** in Bengaluru—and followed it up in **2026** by securing **3rd Place in the APAC Region ($500 prize)** with `VEXORA (FlowGuard)`. Across research and production builds, I focus on three lanes: **remote sensing colorization (`GeoColor-AI` — IEEE)**, **clinical multimodal transformers (`EndoScan-VLM` — Springer)**, and **event-driven enterprise backends (`SyncKar`)**.
+With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-Person Track) for building an explainable cardiac MRI diagnostic platform—earning an invitation to present our architecture at the **IBM Systems Development Lab (ISDL)** in Bengaluru—and followed it up in **2026** by securing **3rd Place in the APAC Region ($500 prize)** with `VEXORA (FlowGuard)` as part of a team. Across research and team builds, I focus on three lanes: **remote sensing colorization (`GeoColor-AI` — IEEE-format conference paper, status: [FILL: submitted / accepted / published])**, **clinical multimodal models (`EndoScan-VLM` — research prototype)**, and **event-driven enterprise backends (team project `SyncKar`)**.
 
 ---
 
@@ -93,42 +93,65 @@ With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-
 
 | 🛰️ Generative & Vision AI | 🏥 Clinical & Multimodal AI | ⚙️ Distributed & Cloud Systems | 📊 Agentic & Graph ML |
 | :--- | :--- | :--- | :--- |
-| Homomorphic Despeckling · ResNet-18 FiLM · Latent Diffusion · OpenCV · PyTorch | Vision Transformers (ViT) · BioClinicalBERT · MobileNetV2 · Grad-CAM | Apache Kafka · PostgreSQL Outbox · Redis · FastAPI · IBM Db2 & Cloud | Multi-Agent Guardrails · XGBoost · TreeSHAP · IBM LinuxONE · AML Graph Tracing |
-| *Translating noisy sensor signals into actionable imagery.* | *Explainable diagnostics where false negatives cost lives.* | *Zero-data-loss event streaming with tamper-evident audit logs.* | *Evidence-grounded reasoning and real-time anomaly detection at scale.* |
+| Homomorphic Despeckling · ResNet-18 FiLM · Latent Diffusion · OpenCV · PyTorch | ResNet-34 · DistilBERT · cross-attention fusion · MobileNetV2 · Grad-CAM | Apache Kafka · PostgreSQL Outbox · Redis · FastAPI · IBM Db2 & Cloud | Multi-Agent Guardrails · XGBoost · TreeSHAP · IBM LinuxONE · AML Graph Tracing |
+| *Translating noisy sensor signals into actionable imagery.* | *Explainable, patient-level-validated diagnostics where false negatives cost lives.* | *Outbox-pattern event streaming with tamper-evident audit logs.* | *Evidence-grounded reasoning and real-time anomaly detection at scale.* |
 
 ---
 
 ### 🚀 Featured Systems
 
-#### 1. [`GeoColor-AI-SAR-Colorization`](https://github.com/Gedipudidarshani/GeoColor-AI-SAR-Colorization) — 📄 IEEE Conference Paper
-**Physics-Guided SAR-to-Optical Colorization with Radiometry-Preserving Despeckling**
-* Translates grayscale Sentinel-1 Synthetic Aperture Radar (SAR) imagery into realistic optical RGB reconstructions using multiplicative speckle priors (E[F] = 1) and terrain FiLM conditioning, achieving **14.33 dB PSNR** (+1.75 dB over Pix2Pix, Wilcoxon p = 0.013) across 600 unseen test tiles on a strict scene-level split.
+> **How to read this section.** Projects are grouped by my involvement: **built by me** first, then **team projects**, then
+> **open source**. Every number links to a file in the linked repo, and where a result is a limitation I say so.
+
+#### Built by me
+
+##### 1. [`GeoColor-AI-SAR-Colorization`](https://github.com/Gedipudidarshani/GeoColor-AI-SAR-Colorization) — IEEE-format conference paper (status: [FILL])
+**Physics-Guided SAR-to-Optical Colorization with Radiometry-Preserving Despeckling** · *Team project, co-authors listed in the repo. My contribution: [FILL: exactly which parts I implemented]*
+* Translates Sentinel-1 SAR into optical-like RGB using a multiplicative speckle prior (E[F] = 1) and terrain FiLM conditioning. On **600 tiles from 8 held-out scenes** the final model scores **14.33 dB PSNR, +1.75 dB over Pix2Pix** (wins on 8/8 scenes). The +0.18 dB gain over a plain U-Net (tile-level p = 0.013) is **not significant when scenes are the unit** (95% CI −0.56 to +0.79 dB); the repo says so and re-derives these numbers in tests ([results](https://github.com/Gedipudidarshani/GeoColor-AI-SAR-Colorization/blob/main/results/metrics.json)).
 * `PyTorch` `Radar Physics` `ResNet-18 FiLM` `OpenCV` `Streamlit`
 
-#### 2. [`Explainable-Fund-Flow-Tracing-for-Fraud-Detection`](https://github.com/Gedipudidarshani/Explainable-Fund-Flow-Tracing-for-Fraud-Detection) — 🥉 3rd Place APAC, IBM Z Datathon 2026
-**VEXORA (FlowGuard) — Real-Time AML Transaction Graph Engine on IBM LinuxONE**
-* Detects multi-hop money laundering rings using a 186-feature **IBM Snap ML + XGBoost** pipeline on IBM LinuxONE (s390x Telum zDNN) at **86 ms p50 latency** (0.749 PR-AUC), synced with watsonx.ai Runtime (200/200 decision parity) and watsonx.governance.
+##### 2. [`EndoScan-VLM`](https://github.com/Gedipudidarshani/EndoScan-VLM) — research prototype
+**Multimodal pelvic-MRI + symptom-text model (ResNet-34 patch tokens × DistilBERT tokens, cross-attention, Grad-CAM)**
+* FastAPI service, Streamlit UI, DICOM pipeline and patient-level split code. **No diagnostic performance is claimed:** no labelled endometriosis data exists yet, so patient-level validation is pending and earlier accuracy figures (which came from synthetic/example data) have been withdrawn. See the [model card](https://github.com/Gedipudidarshani/EndoScan-VLM/blob/main/MODEL_CARD.md).
+* Paper: [FILL: title, venue, status (published / accepted / under review), DOI or link]
+* `PyTorch` `timm` `Transformers` `FastAPI` `Grad-CAM`
+
+##### 3. [`RESQ-4.0`](https://github.com/Gedipudidarshani/RESQ-4.0) — Diwali Hacks (Voice: Listen & Act) · Top 10 Finalist [FILL: link to results page]
+**Failure-aware 112 emergency call-taker co-pilot: incident continuity engine** · [FILL: live demo URL] · [FILL: video URL]
+* Rule-based Tamil/English intent extraction (text, not audio), caller-vs-incident location separation, SQLite persistence with restart recovery, idempotent dispatch proposals and operator-authorised actions. **141 tests** (exhaustive state machine, safety invariants, 10 scripted scenarios). **No labelled call set exists, so accuracy and latency are not measured**; an earlier hard-coded benchmark was removed ([PR]()).
+* `FastAPI` `SQLite` `SSE` `Pydantic`
+
+##### 4. [`ring-trace`](https://github.com/Gedipudidarshani/ring-trace) — K! Hacks 4.0 (Team Twilight)
+**Adversarial Prosecutor-vs-Defender AML investigation engine with deterministic evidence stress-tests**
+* On a labelled **76-case synthetic suite** (including adversarial cases) it reaches **84% decision accuracy vs 58% for a detector-only baseline**, cutting false escalations from 68% to 16% and withholding corrupt-record cases (7/7), while **missing 2 of 4 hard archetypes** (documented). Its deterministic validator rejected 456/456 injected bad claims (a test of the validator, not of any LLM). Agents are deterministic and rule-based, not LLMs; all numbers come from `GET /api/benchmark/run`.
+* `FastAPI` `Graph analysis` `Deterministic validation`
+
+#### Team projects (my role stated per project)
+
+##### 5. [`Explainable-Fund-Flow-Tracing-for-Fraud-Detection`](https://github.com/Gedipudidarshani/Explainable-Fund-Flow-Tracing-for-Fraud-Detection) — 🥉 3rd Place APAC, IBM Z Datathon 2026
+**VEXORA (FlowGuard) — AML transaction-graph engine on IBM LinuxONE** · *Team project. My role: [FILL: what I actually did]*
+* ML-led alert triage with Snap ML + XGBoost on LinuxONE. The team's own review is explicit that results must not be mixed: on **IBM's public benchmark PR-AUC is 0.0325** (recall@1% 36.2%), whereas **0.749 is on the team's synthetic bank data**, about 23× higher because of generator quirks ([claim register](https://github.com/Gedipudidarshani/Explainable-Fund-Flow-Tracing-for-Fraud-Detection/blob/main/docs/CLAIM_REGISTER.md)). [FILL or remove: "86 ms p50" and "200/200 decision parity", which I could not trace to a file in the repo.]
 * `IBM LinuxONE` `Snap ML` `XGBoost` `TreeSHAP` `watsonx`
 
-#### 3. [`SyncKar-AI4BHARAT`](https://github.com/Gedipudidarshani/SyncKar-AI4BHARAT) — AI for Bharat Hackathon
-**Bidirectional Event-Driven Interoperability Layer**
-* Engineered for Karnataka's Single Window System using **Apache Kafka**, the **PostgreSQL Transactional Outbox pattern**, **Redis idempotency keys**, and **BSA 2023-compliant SHA-256 hash-chained audit ledgers** for tamper-proof state synchronization.
+##### 6. [`SyncKar-AI4BHARAT`](https://github.com/Gedipudidarshani/SyncKar-AI4BHARAT) — AI for Bharat Hackathon
+**Bidirectional event-driven interoperability layer for Karnataka's Single Window System** · *Team project. My role: [FILL]*
+* Kafka, PostgreSQL transactional outbox, Redis idempotency keys and a hash-chained audit ledger.
 * `Python` `Apache Kafka` `PostgreSQL` `Redis` `FastAPI`
 
-#### 4. `RESQ-4.0` — 🏆 Top 10 Finalist, Diwali Hacks
-**Multimodal 112 Emergency Call-Taker Co-Pilot** (Live Demo · Video)
-* Human-in-the-loop AI dispatcher supporting real-time Tamil, English, and Tanglish voice intake via **Gemini Live API**, 15-minute geospatial duplicate clustering, and multi-agency Telegram routing (**100% classification & routing accuracy** across 30 multilingual calls at 2.2 s median latency).
-* `Gemini Live API` `FastAPI` `Lyzr` `BAND.ai` `SSE`
-
-#### 5. [`AI-Powered-Heart-MRI-Classification-for-Clinical-Decision-Support-1`](https://github.com/Gedipudidarshani/AI-Powered-Heart-MRI-Classification-for-Clinical-Decision-Support-1) — 🥈 2nd Place, IBM Z Datathon 2025
-**Explainable Cardiac MRI Triage Platform** (Demo Video)
-* Combines **MobileNetV2** classification with **Grad-CAM** & **Integrated Gradients** saliency heatmaps in under 2 seconds per scan, backed by **Flask**, **IBM Db2**, and **IBM Cloud Object Storage**; presented live at IBM ISDL Bengaluru.
+##### 7. [`AI-Powered-Heart-MRI-Classification-for-Clinical-Decision-Support-1-`](https://github.com/Gedipudidarshani/AI-Powered-Heart-MRI-Classification-for-Clinical-Decision-Support-1-) — 🥈 2nd Place, IBM Z Datathon 2025
+**Explainable cardiac MRI triage platform** · *Team project (Team BIG IRON). My role: [FILL]*
+* MobileNetV2 with Grad-CAM and Integrated Gradients, Flask, IBM Db2 and IBM Cloud Object Storage; presented at IBM ISDL Bengaluru.
 * `TensorFlow` `Keras` `Grad-CAM` `Flask` `IBM Db2` `IBM Cloud`
 
-#### 6. `EndoScan-VLM` (Springer Paper), `KisanNetra` (SIH '26) & `ring-trace` (K! Hacks 4.0)
-* **EndoScan-VLM** *(Springer Publication)*: Multimodal Vision-Language Model fusing **ViT** imaging encoders with **BioClinicalBERT** clinical text (**92.5% accuracy**, **93.8% sensitivity**, **91.2% specificity**).
-* **KisanNetra** *(SIH 2026)*: Offline-first Edge-AI paddy disease & pest sentinel deployed with 5.8 MB FP32 **ONNX MobileNetV3** models and **ESP32** soil telemetry (**94.98% pest accuracy**).
-* **RingTrace** *(K! Hacks 4.0)*: Adversarial Prosecutor vs. Defender multi-agent AML compliance system with 5D deterministic evidence stress-testing (**100% rejection of fabricated citations**).
+##### 8. [`KisanNetra`](https://github.com/Gedipudidarshani/KisanNetra) — SIH 2026
+**Offline-first edge-AI paddy disease & pest sentinel** · *Team project. My role: [FILL]*
+* 5.8 MB FP32 ONNX MobileNetV3 models and ESP32 soil telemetry; **pest accuracy 94.98% (95% CI 93.13–96.35, n = 717)**, disease 87.70% (n = 1,000) ([END_TO_END_MASTER.md](https://github.com/Gedipudidarshani/KisanNetra/blob/main/END_TO_END_MASTER.md)).
+* `ONNX` `MobileNetV3` `ESP32` `Edge AI`
+
+#### Open source
+
+##### 9. [`kllm`](https://github.com/SANTHAN-KUMAR/kllm) — contributor
+* **2 merged PRs:** [#20](https://github.com/SANTHAN-KUMAR/kllm/pull/20) one-click setup for Aider, and [#18](https://github.com/SANTHAN-KUMAR/kllm/pull/18) portable Python check in `test_best_of_n_attempts`. Further PRs (Telugu quick-start docs, SDK examples) are open.
 
 ---
 
@@ -137,7 +160,7 @@ With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-
 | Date | Milestone | Impact |
 | :--- | :--- | :--- |
 | **Dec 2026** | 🚗 **Incoming Engineering Intern — Stellantis (EIA Dept)** | Selected for a 6-month on-site engineering internship in Enterprise Information & Analytics in Chennai. |
-| **Dec 2026** | 🏆 **Top 10 Finalist — Diwali Hacks (Voice: Listen & Act)** | Built and deployed RESQ 4.0, a live multilingual 112 emergency call-taker co-pilot. |
+| **Dec 2026** | 🏆 **Top 10 Finalist — Diwali Hacks (Voice: Listen & Act)** | Built RESQ 4.0, a 112 emergency call-taker co-pilot prototype (Tamil/English text intake, incident continuity). |
 | **Nov 2026** | 🥉 **3rd Place (APAC Region) — IBM Z Datathon 2026** | Awarded $500 APAC prize for AI Innovation (Team BIG IRON 2.0) for building VEXORA on IBM LinuxONE. |
 | **Apr 2026** | 🎖️ **IBM Systems Development Lab (ISDL), Bengaluru** | Invited to present Team BIG IRON's cardiac MRI AI architecture to IBM engineering leads. |
 | **2025** | 🥈 **2nd Place — IBM Z Datathon 2025** | National runner-up (Chennai In-Person Track) with Team BIG IRON for clinical MRI decision support. |
@@ -181,7 +204,7 @@ With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-
 
 | 🏆 Battle-Tested Execution | 🔬 Research + Production | ⚙️ End-to-End Ownership | 📈 Strong Fundamentals |
 | :--- | :--- | :--- | :--- |
-| 2× IBM Z Datathon winner ('25 & '26), Diwali Hacks Top 10 finalist, and IBM ISDL presenter under strict hackathon deadlines. | Comfortable writing Springer/IEEE papers and custom PyTorch architectures—or wiring Kafka & SQL outbox schemas. | From CUDA/PyTorch model training to FastAPI microservices, ONNX edge deployments, and Streamlit dashboards. | 9.17 CGPA (Rank 4 in AI & DS) paired with consistent DSA practice in Java and Python. |
+| IBM Z Datathon 2nd place (2025) and 3rd APAC (2026), Diwali Hacks Top 10 finalist, and IBM ISDL presenter, all under hackathon deadlines. | Research-paper writing (paper statuses: see projects above) and custom PyTorch architectures; I check my own claims and publish the corrections. | From PyTorch model training to FastAPI services, ONNX edge deployments and Streamlit dashboards (per-project roles above). | 9.17 CGPA (Rank 4 in AI & DS) paired with consistent DSA practice in Java and Python. |
 
 ---
 
@@ -197,3 +220,5 @@ With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-
 <div align="center">
   <i>Building intelligent systems that are explainable, resilient, and ready for the real world • <a href="https://gedipudidarshani.vercel.app/">gedipudidarshani.vercel.app</a></i>
 </div>
+
+<sub>Last updated: 2026-12-08. Claims link to files in the referenced repositories; items marked [FILL] are awaiting owner confirmation.</sub>
