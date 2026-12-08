@@ -126,7 +126,7 @@ With **Team BIG IRON**, I placed **2nd in the IBM Z Datathon 2025** (Chennai In-
 * `TensorFlow` `Keras` `Grad-CAM` `Flask` `IBM Db2` `IBM Cloud`
 
 #### 6. `EndoScan-VLM` (Springer Paper), `KisanNetra` (SIH '26) & `ring-trace` (K! Hacks 4.0)
-* **EndoScan-VLM** *(Springer Publication)*: Multimodal Vision-Language Model fusing **ViT** imaging encoders with **BioClinicalBERT** clinical text (**92.5% accuracy**, **93.8% sensitivity**, **91.2% specificity**).
+* **EndoScan-VLM** *(Springer Publication)*: Research prototype combining pelvic scans and symptom text (ResNet-34 + DistilBERT, FastAPI, Streamlit, Docker). Not yet validated on labelled patient data.
 * **KisanNetra** *(SIH 2026)*: Offline-first Edge-AI paddy disease & pest sentinel deployed with 5.8 MB FP32 **ONNX MobileNetV3** models and **ESP32** soil telemetry (**94.98% pest accuracy**).
 * **RingTrace** *(K! Hacks 4.0)*: Adversarial Prosecutor vs. Defender multi-agent AML compliance system with 5D deterministic evidence stress-testing (**100% rejection of fabricated citations**).
 
